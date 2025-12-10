@@ -1,0 +1,795 @@
+@charset "UTF-8";
+/* CSS Document */
+body {	margin: 0;
+}
+
+.logo {
+    width: 148px;
+    height: 129px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+nav .seperate {
+    margin-right: 0px;
+    background-image: url(../images/Logo.png);
+    background-repeat: no-repeat;
+    width: 148px;
+    height: 129px;
+    display: block;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+    align-self: center;
+}
+
+nav .seperate:hover {
+    background-image: url(../images/LogoHover.png);
+    width: 148px;
+    height: 129px;
+    display: block;
+}
+
+nav a {
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: #000;
+    font-family: "Kaushan Script";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    gap: 10px;
+}
+
+nav a:hover {
+    color: #A0522D;
+}
+
+.coffee {
+    margin-left: 200px;
+}
+
+.headcontent {
+    background-image: url(../images/Background1.png);
+    width: 1440px;
+    height: 640px;
+    color: #FFF;
+    font-family: "Kaushan Script";
+    font-size: 46px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    display: flex;
+    position: relative;
+}
+
+h1 {
+    width: 500px;
+    margin-left: 100px;
+    margin-top: 110px;
+}
+
+.nav-icon {
+    width: 43px;
+    height: 47px;
+    margin-top: 8px;
+}
+
+.nav-icon2 {
+    width: 60px;
+    height: 37px;
+    margin-top: 14px;
+}
+
+.nav-icon3 {
+    width: 20px;
+    height: 40px;
+    transform: rotate(7.905deg);
+    margin-top: 8px;
+}
+
+.nav-icon4 {
+    width: 35px;
+    height: 38px;
+    margin-top: 10px;
+}
+
+.headboarder {
+    border-top: #541A00 15px solid;
+    width: 1440px
+}
+
+main {
+    background-color: #541A00;
+    margin-top: -120px;
+    width: 1440px;
+    height: 3452px;
+    display: block;
+}
+
+section {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 987px;
+    margin-left: 230px;
+    display: block;
+    padding-top: 126px;
+}
+
+section p {
+    margin-top: 126px;
+}
+
+.section1boarder {
+    border-bottom: #923C1F 15px solid;
+    width: 1440px;
+    margin-top: 126px;
+    margin-left: -230px;
+}
+
+.section2rows {
+    display: grid;
+    grid-template-columns: 630px 1fr 1fr 1fr;
+    margin-top: 126px;
+    margin-left: -80px;
+}
+
+.section2text1 img {
+    width: 440px;
+    height: 648px;
+    margin-top: 341px;
+}
+
+.section2text1 h1 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -32px;
+}
+
+.section2text1 p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 32px;
+}
+
+.section2text2 img {
+    width: 535px;
+    height: 578px;
+    margin-top: -20px;
+    margin-bottom: 224px;
+}
+
+.section2text2 h1 {
+    width: 561px;
+    height: 91px;
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 132px;
+}
+
+.section2text2 p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 32px;
+}
+
+.p1t1 {
+    width: 560px;
+}
+
+.section2boarder {
+    border-bottom: #923C1F 15px solid;
+    width: 1440px;
+    margin-top: 150px;
+    margin-left: -230px;
+}
+
+.section3 h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+.section3 p {
+    width: 1121px;
+    height: 236px;
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 32px;
+    margin-left: -50px;
+}
+
+.section3boarder {
+    border-bottom: #923C1F 15px solid;
+    width: 1440px;
+    margin-top: 126px;
+    margin-left: -230px;
+    margin-top: 150px;
+}
+
+footer {
+    background-color: #FFF;
+    width: 1440px;
+    height: 160px;
+    display: flex;
+    flex-direction: row;
+    gap: 300px;
+    align-items: center;
+    justify-content: center;
+}
+
+footer img {
+    width: 148px;
+    height: 129px;
+}
+
+footer h2 {
+    color: #000;
+    font-family: "Kaushan Script";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -40px;
+    margin-left: -5px;
+}
+
+footer p {
+    color: #000;
+    font-family: Kavivanar;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -32px;
+}
+
+.footer1 {
+    width: 174px;
+    height: 62px;
+}
+
+.footer2 {
+    width: 231px;
+    height: 61px;
+}
+
+
+
+
+
+
+
+
+.headcontentabout {
+    background-image: url(../images/page4header.png);
+    width: 1440px;
+    height: 300px;
+}
+
+.headcontentabout h1 {
+    color: #FFF;
+    font-family: "Kaushan Script";
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -5px;
+    padding-left: 455px;
+}
+
+.maintoptext {
+    text-align: center;
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding-top: 90px;
+    margin-bottom: -120px;
+}
+
+.mainabout {
+    margin-top: -100px;
+    width: 1440px;
+    height: 3652px;
+}
+
+
+.section2rowsp4 {
+    display: grid;
+    grid-template-columns: 630px 1fr 1fr 1fr;
+    margin-top: 126px;
+    margin-left: -40px;
+}
+
+
+.section2text2p4text1 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 510px;
+    height: 216px;
+    margin-top: 192px;
+}
+
+.section2img1p4 {
+    margin-top: 252px;
+}
+
+.section2text2p4text2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 510px;
+    height: 252px;
+    margin-left: -80px;
+}
+
+.section2img2p4 {
+    margin-top: 20px;
+    margin-bottom: 92px;
+}
+
+.section3p4 h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    margin-top: -10px;
+    margin-left: -5px;
+}
+
+.map {
+    display: flex;
+    justify-content: center;
+}
+
+.section4p4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 200px;
+    margin-top: -80px;
+}
+
+.section4p4 h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.Values ul {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -80px;
+    width: 407px;
+}
+
+.Contact ul {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -80px;
+    width: 364px;
+}
+
+.section5p4 {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    margin-top: -140px;
+    margin-left: 300px;
+}
+
+.section5p4 h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.appicon {
+    width: 144px;
+    height: 143px;
+}
+
+
+
+
+
+
+
+.headcontentcoffee {
+    background-image: url(../images/page2header.png);
+    width: 1440px;
+    height: 300px;
+}
+
+.headcontentcoffee h1 {
+    color: #FFF;
+    font-family: "Kaushan Script";
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -20px;
+    padding-left: 455px;
+}
+
+.section2rowsp2 {
+    display: grid;
+    grid-template-columns: 630px 1fr 1fr 1fr;
+    margin-top: 126px;
+    margin-left: -120px;
+    gap: 150px;
+}
+
+.section2text1p2 p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.p2t1 {
+    margin-top: -32px;
+}
+
+.p2t2 {
+    margin-top: 32px;
+}
+
+.section2text1p2 h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 82px;
+}
+
+.coffeephotos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.coffeephotos h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.coffeephotos p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -20px;
+    width: 370px
+}
+
+.coffee2, .coffee4 {
+    margin-left: 120px;
+}
+
+.coffee3, .coffee4 {
+    margin-top: 80px;
+    margin-bottom: -40px;
+}
+
+.coffee1 p {
+    margin-left: -25px;
+}
+
+.coffee3 p {
+    margin-left: -26px;
+}
+
+.coffee4 p {
+    margin-left: -28px;
+}
+
+.s4p2 {
+    display: grid;
+    grid-template-columns: 630px 1fr 1fr 1fr;
+}
+
+.comments p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 528px;
+    margin-top: 50px;
+}
+
+.comments h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.scone h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-left: -20px;
+    margin-top: -60px;
+}
+
+.comments {
+    margin-top: -40px;
+    margin-left: -100px;
+}
+
+.scone img {
+    width: 427px;
+    height: 408px;
+    margin-left: -80px;
+    margin-top: -30px;
+}
+
+.scone {
+    margin-left: -40px;
+}
+
+
+
+
+
+
+
+.headcontenttea {
+    background-image: url(../images/page3header.png);
+    width: 1440px;
+    height: 300px;
+}
+
+.headcontenttea h1 {
+    color: #FFF;
+    font-family: "Kaushan Script";
+    font-size: 128px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -10px;
+    padding-left: 512px;
+}
+
+.section2rowsp3 {
+    display: grid;
+    grid-template-columns: 630px 1fr 1fr 1fr;
+    margin-top: 126px;
+    margin-left: -120px;
+    gap: 150px;
+}
+
+.section2text1p3 p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.p3t1 {
+    margin-top: -32px;
+}
+
+.p3t2 {
+    margin-top: 80px;
+}
+
+.section2text1p3 h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 82px;
+}
+
+.teaphotos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 40px;
+}
+
+.teaphotos h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.teaphotos p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: -20px;
+    width: 398px
+}
+
+.tea2, .tea4 {
+    margin-left: 120px;
+}
+
+.tea3, .tea4 {
+    margin-top: 80px;
+    margin-bottom: -40px;
+}
+
+.tea1 p {
+    margin-left: -3px;
+}
+
+.tea1 h2 {
+    margin-left: 35px;
+}
+
+.tea2 h2 {
+    margin-left: 30px;
+
+}
+
+.tea2 p {
+    margin-left: -8px;
+}
+
+.tea3 h2 {
+    margin-left: 75px;
+}
+
+.tea3 p {
+    margin-left: -25px;
+}
+
+.tea4 h2 {
+    margin-left: 25px;
+}
+
+.tea4 p {
+    margin-left: -25px;
+}
+
+.s4p3 {
+    display: grid;
+    grid-template-columns: 630px 1fr 1fr 1fr;
+}
+
+.comments p {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 528px;
+    margin-top: 50px;
+}
+
+.comments h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.cinnbun h2 {
+    color: #FFF;
+    font-family: Kavivanar;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-left: -20px;
+    margin-top: -60px;
+}
+
+.comments {
+    margin-top: -20px;
+    margin-left: -100px;
+}
+
+.cinnbun img {
+    width: 427px;
+    height: 408px;
+    margin-left: -80px;
+    margin-top: -30px;
+}
+
+.cinnbun {
+    margin-left: -40px;
+}
+
+.maintea {
+    margin-top: -100px;
+    width: 1440px;
+    height: 3612px;
+}
